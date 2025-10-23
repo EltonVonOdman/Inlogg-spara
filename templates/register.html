@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block content %}
+<h1>Registrera konto</h1>
+
+<form action="{{ url_for('register') }}" method="POST" class="card">
+  <label for="username">Användarnamn</label>
+  <input id="username" name="username" type="text" required>
+
+  <label for="password">Lösenord</label>
+  <input id="password" name="password" type="password" required>
+
+  <label for="full_name">Fullständigt namn (valfritt)</label>
+  <input id="full_name" name="full_name" type="text">
+
+  <button type="submit">Skapa konto</button>
+</form>
+
+<p style="text-align:center;margin-top:12px;">
+  Har du redan konto?
+  <a href="{{ url_for('index') }}">Logga in</a>
+</p>
+{% endblock %}

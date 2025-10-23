@@ -1,0 +1,136 @@
+/* === All css gjort av chat gpt === */
+
+
+*{ 
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  background-size: 400% 400%;
+  animation: gradientShift 10s ease infinite;
+  color: #fff;
+  margin: 0;
+}
+
+/* === ANIMERAD BAKGRUND === */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === KONTAINER === */
+.container {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === RUBRIKER === */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 0 0 5px rgba(255,255,255,0.4);
+}
+
+/* === FORMULÄR === */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-size: 0.9em;
+  color: #e0e0e0;
+  margin-bottom: -5px;
+}
+
+input {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 1em;
+  transition: background 0.2s, transform 0.2s;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+input:focus {
+  background: rgba(255,255,255,0.25);
+  transform: scale(1.02);
+}
+
+/* === KNAPP === */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* === LÄNKAR === */
+a {
+  color: #00d9ff;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+a:hover {
+  color: #90f0ff;
+  text-shadow: 0 0 5px #00d9ff;
+}
+
+/* === TEXT UNDER FORM === */
+p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #e0e0e0;
+}
+
+/* === RESPONSIV DESIGN === */
+@media (max-width: 480px) {
+  .container {
+    margin: 20px;
+    padding: 30px 20px;
+  }
+  h1 { font-size: 1.6em; }
+}
